@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-01T08:32:09.203Z",
+ "syncedAt": "2026-12-02T10:27:08.243Z",
  "accounts": [
   {
    "secUid": "MS4wLjABAAAAGUIXLVBVRv48mNYj4ieU5HU7y6iXSST_Whana-c8Jts6t-AtB_A2b_aB4_sENp5T",
@@ -7,15 +7,15 @@
    "douyinId": "endjfjk",
    "postCount": 11,
    "ipLocation": "广东",
-   "ipAt": "2026-12-01T08:29:05.190Z",
+   "ipAt": "2026-12-02T10:25:13.855Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/8db7m3buxvzelzg/s6t_at_ba2ba_b4s_enp5_t_h7rflwba2n.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_29460abd1df1cf3c14840273fec0995d.jpeg?from=2956013662",
    "signature": "( ,,>ヮ<,,) =\n小宝贝：@小钢牙",
    "verify": "",
    "verifyType": "none",
-   "followerCount": 270,
+   "followerCount": 269,
    "followingCount": 82,
-   "totalFavorited": 38090,
+   "totalFavorited": 38087,
    "awemeCount": 11,
    "live": {
     "isLive": false,
@@ -874,6 +874,14 @@
      "following": 82,
      "liked": 38090,
      "posts": 11
+    },
+    {
+     "at": "2026-12-02T10:25:13.855Z",
+     "day": "2026-12-02",
+     "followers": 269,
+     "following": 82,
+     "liked": 38087,
+     "posts": 11
     }
    ],
    "_probe": {
@@ -919,7 +927,7 @@
     "tries": 1,
     "add": 1
    },
-   "profileAt": "2026-12-01T08:29:05.190Z",
+   "profileAt": "2026-12-02T10:25:13.855Z",
    "posts": [
     {
      "id": "7699007556488458427",
@@ -998,13 +1006,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ggoctkykx45za35/7644881036137423097_c93i89gy01.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ks9oo5j2j114kks/7644881036137423097_0_u64cz100xi.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/2tm60f7o4bla08l/7644881036137423097_z3vxesqwlv.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -1117,13 +1123,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ooiok78f0jz1bsl/7580324391335575673_gn7j76bmrm.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/tbkzs70zuwcx24b/7580324391335575673_0_1zb0gmk1cg.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/bbqyenq1wijwl02/7580324391335575673_su5vypyoqy.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -1132,7 +1136,7 @@
      "account": "endjfjk",
      "type": "note",
      "desc": "面相学根本就不准 虽然我每天都极尽恶毒地言语诅咒我的仇人 但我的长相还是呆萌无辜可爱调皮大方水灵那一挂的#双鱼",
-     "digg": 6323,
+     "digg": 6321,
      "commentCount": 54,
      "collectCount": 867,
      "shareCount": 502,
@@ -1149,7 +1153,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/9z1pxjyrhzzcu1g/7575901290028790777_0_sllib1pkyx.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/nfn30knjhnfvr4o/7575901290028790777_bw3lef524o.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -1163,7 +1167,7 @@
      "desc": "一切都是男的骗我 女的欠我 老的冤枉我 小的欺负我 身边的霸凌我 网上的笑话我 你们全都对不起我#双鱼",
      "digg": 14100,
      "commentCount": 79,
-     "collectCount": 1689,
+     "collectCount": 1688,
      "shareCount": 724,
      "playCount": 0,
      "createdAt": 1762166584,
@@ -1207,7 +1211,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/588vxanconwr91b/7489751874988543290_0_yr33zcdfr0.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/od3vz80uq20tofa/7489751874988543290_43n19clr2t.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -1251,7 +1255,7 @@
    "douyinId": "yi1315987",
    "postCount": 21,
    "ipLocation": "广东",
-   "ipAt": "2026-12-01T08:29:05.206Z",
+   "ipAt": "2026-12-02T10:25:13.864Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/warifk156dc294f/oli_yumxw8dft_l0_ed_xw_jc25zns3nq.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oYVkIoeaAONrYW8DAAnAQSAF9JlgCCAAAYDybf.jpeg?from=2956013662",
    "signature": "",
@@ -2113,6 +2117,14 @@
      "following": 214,
      "liked": 1267,
      "posts": 21
+    },
+    {
+     "at": "2026-12-02T10:25:13.864Z",
+     "day": "2026-12-02",
+     "followers": 71,
+     "following": 214,
+     "liked": 1267,
+     "posts": 21
     }
    ],
    "_probe": {
@@ -2168,7 +2180,7 @@
      "add": 0
     }
    },
-   "profileAt": "2026-12-01T08:29:05.206Z",
+   "profileAt": "2026-12-02T10:25:13.864Z",
    "posts": [
     {
      "id": "7704397708472541049",
@@ -2409,7 +2421,7 @@
      "type": "note",
      "desc": "如果情绪有出口 那一定是登机口#机票碎片 #登机牌 #登机前拍照",
      "digg": 53,
-     "commentCount": 666,
+     "commentCount": 0,
      "collectCount": 9,
      "shareCount": 13,
      "playCount": 0,
@@ -2510,13 +2522,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ofwth5k8h8x2yrc/7585960360549666085_pp29se6eie.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/jhq199df3pv5nyb/7585960360549666085_0_s4zss68wop.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/hciaz6x79okus63/7585960360549666085_bchn3f794k.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2574,7 +2584,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/hyns98if19rhqt2/7577674393926087077_0_ai52na8x6g.jpg"
      ],
-     "music": null,
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/cqn4yyy7d3v7p86/7577674393926087077_09d5zldl4y.mp3",
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -2840,13 +2850,13 @@
    "douyinId": "ww237729",
    "postCount": 1,
    "ipLocation": "广东",
-   "ipAt": "2026-12-01T08:29:05.206Z",
+   "ipAt": "2026-12-02T10:25:13.864Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/gtfnd193gsb75p3/v_gixiclk_n2m_ce3_foiu_0tryq882f3.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_919ce9fa47679563f80c81a1574df2eb.jpeg?from=2956013662",
    "signature": "希望你能记得我.",
    "verify": "",
    "verifyType": "none",
-   "followerCount": 19,
+   "followerCount": 18,
    "followingCount": 9,
    "totalFavorited": 266,
    "awemeCount": 1,
@@ -3512,9 +3522,17 @@
      "posts": 2
     },
     {
-     "at": "2026-12-01T08:29:05.206Z",
+     "at": "2026-12-01T20:30:52.896Z",
      "day": "2026-12-01",
-     "followers": 19,
+     "followers": 18,
+     "following": 9,
+     "liked": 266,
+     "posts": 2
+    },
+    {
+     "at": "2026-12-02T10:25:13.864Z",
+     "day": "2026-12-02",
+     "followers": 18,
      "following": 9,
      "liked": 266,
      "posts": 1
@@ -3559,7 +3577,7 @@
     "pages": 0,
     "why": "skip"
    },
-   "profileAt": "2026-12-01T08:29:05.206Z",
+   "profileAt": "2026-12-02T10:25:13.864Z",
    "posts": [
     {
      "id": "7697980969253375141",
@@ -3583,7 +3601,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/0bdio1njhzwzohu/7697980969253375141_0_320ureqbk7.jpg"
      ],
-     "music": null,
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/3wxmn5udj75v39l/7697980969253375141_y96u5laucc.mp3",
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -3649,7 +3667,7 @@
     "got": {
      "like": 14100,
      "comment": 79,
-     "collect": 1689,
+     "collect": 1688,
      "share": 724,
      "time": 0
     }
@@ -3668,15 +3686,15 @@
   ]
  },
  "_diag": {
-  "at": "2026-12-01T08:30:52.834Z",
+  "at": "2026-12-02T10:15:52.118Z",
   "ch": "http",
   "code": 0,
   "everyMin": 15,
   "fresh": 0,
-  "nextAt": "2026-12-01T08:46:06.794Z",
-  "round": 2170,
+  "nextAt": "2026-12-02T10:30:00.000Z",
+  "round": 2258,
   "runner": "cf-worker",
-  "seconds": 14,
+  "seconds": 8,
   "stage": "done",
   "tail": "Worker 采集完成：3 个号 · 无浏览器进程"
  },
