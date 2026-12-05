@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-04T20:31:31.270Z",
+ "syncedAt": "2026-12-05T05:46:32.225Z",
  "accounts": [
   {
    "secUid": "MS4wLjABAAAAGUIXLVBVRv48mNYj4ieU5HU7y6iXSST_Whana-c8Jts6t-AtB_A2b_aB4_sENp5T",
@@ -7,7 +7,7 @@
    "douyinId": "endjfjk",
    "postCount": 11,
    "ipLocation": "广东",
-   "ipAt": "2026-12-04T20:29:38.815Z",
+   "ipAt": "2026-12-05T05:44:05.608Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/8db7m3buxvzelzg/s6t_at_ba2ba_b4s_enp5_t_h7rflwba2n.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_29460abd1df1cf3c14840273fec0995d.jpeg?from=2956013662",
    "signature": "( ,,>ヮ<,,) =\n小宝贝：@小钢牙",
@@ -15,7 +15,7 @@
    "verifyType": "none",
    "followerCount": 266,
    "followingCount": 82,
-   "totalFavorited": 38097,
+   "totalFavorited": 38096,
    "awemeCount": 11,
    "live": {
     "isLive": false,
@@ -906,6 +906,14 @@
      "following": 82,
      "liked": 38097,
      "posts": 11
+    },
+    {
+     "at": "2026-12-05T05:44:05.608Z",
+     "day": "2026-12-05",
+     "followers": 266,
+     "following": 82,
+     "liked": 38096,
+     "posts": 11
     }
    ],
    "_probe": {
@@ -945,13 +953,13 @@
    "listPages": 2,
    "listPc": {
     "via": "sign",
-    "pages": 1,
+    "pages": 2,
     "why": "enough",
     "got": 11,
     "tries": 1,
     "add": 1
    },
-   "profileAt": "2026-12-04T20:29:38.815Z",
+   "profileAt": "2026-12-05T05:44:05.608Z",
    "posts": [
     {
      "id": "7699007556488458427",
@@ -975,7 +983,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/igaus2tdwk75pfo/7699007556488458427_0_1rohgpgzxg.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/duyh28ugqjv7rlk/7699007556488458427_le6r97kl01.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -1164,7 +1172,7 @@
      "account": "endjfjk",
      "type": "note",
      "desc": "面相学根本就不准 虽然我每天都极尽恶毒地言语诅咒我的仇人 但我的长相还是呆萌无辜可爱调皮大方水灵那一挂的#双鱼",
-     "digg": 6320,
+     "digg": 6319,
      "commentCount": 54,
      "collectCount": 866,
      "shareCount": 502,
@@ -1283,7 +1291,7 @@
    "douyinId": "yi1315987",
    "postCount": 21,
    "ipLocation": "广东",
-   "ipAt": "2026-12-04T20:29:38.826Z",
+   "ipAt": "2026-12-05T05:44:05.619Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/warifk156dc294f/oli_yumxw8dft_l0_ed_xw_jc25zns3nq.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oYVkIoeaAONrYW8DAAnAQSAF9JlgCCAAAYDybf.jpeg?from=2956013662",
    "signature": "",
@@ -2177,6 +2185,14 @@
      "following": 215,
      "liked": 1267,
      "posts": 21
+    },
+    {
+     "at": "2026-12-05T05:44:05.619Z",
+     "day": "2026-12-05",
+     "followers": 71,
+     "following": 215,
+     "liked": 1267,
+     "posts": 21
     }
    ],
    "_probe": {
@@ -2224,15 +2240,15 @@
     "pc": {
      "pages": 0,
      "why": "idle",
-     "res": 1,
+     "res": 2,
      "scrolls": 5,
      "title": "wo八方来财的抖音 - 抖音",
      "login": false,
-     "api": "https://www.douyin.com/aweme/v1/web/aweme/post/",
+     "api": "https://www-hj.douyin.com/aweme/v1/web/aweme/post/",
      "add": 0
     }
    },
-   "profileAt": "2026-12-04T20:29:38.826Z",
+   "profileAt": "2026-12-05T05:44:05.619Z",
    "posts": [
     {
      "id": "7704397708472541049",
@@ -2430,7 +2446,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/sdkazvb3rus05yw/7699048217669457316_0_wc74l0c9pi.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/dcj2kxi5djipeaf/7699048217669457316_lfap0qfvh1.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -2574,13 +2590,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ofwth5k8h8x2yrc/7585960360549666085_pp29se6eie.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/jhq199df3pv5nyb/7585960360549666085_0_s4zss68wop.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/hciaz6x79okus63/7585960360549666085_bchn3f794k.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2904,15 +2918,15 @@
    "douyinId": "ww237729",
    "postCount": 1,
    "ipLocation": "广东",
-   "ipAt": "2026-12-04T20:29:38.826Z",
+   "ipAt": "2026-12-05T05:44:05.619Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/gtfnd193gsb75p3/v_gixiclk_n2m_ce3_foiu_0tryq882f3.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_919ce9fa47679563f80c81a1574df2eb.jpeg?from=2956013662",
    "signature": "希望你能记得我.",
    "verify": "",
    "verifyType": "none",
    "followerCount": 18,
-   "followingCount": 9,
-   "totalFavorited": 266,
+   "followingCount": 11,
+   "totalFavorited": 265,
    "awemeCount": 1,
    "live": {
     "isLive": false,
@@ -3606,6 +3620,22 @@
      "following": 9,
      "liked": 266,
      "posts": 1
+    },
+    {
+     "at": "2026-12-04T23:45:51.817Z",
+     "day": "2026-12-04",
+     "followers": 18,
+     "following": 11,
+     "liked": 266,
+     "posts": 2
+    },
+    {
+     "at": "2026-12-05T05:44:05.619Z",
+     "day": "2026-12-05",
+     "followers": 18,
+     "following": 11,
+     "liked": 265,
+     "posts": 1
     }
    ],
    "_probe": {
@@ -3647,7 +3677,7 @@
     "pages": 0,
     "why": "skip"
    },
-   "profileAt": "2026-12-04T20:29:38.826Z",
+   "profileAt": "2026-12-05T05:44:05.619Z",
    "posts": [
     {
      "id": "7697980969253375141",
@@ -3756,15 +3786,15 @@
   ]
  },
  "_diag": {
-  "at": "2026-12-04T20:30:51.904Z",
+  "at": "2026-12-05T05:45:51.926Z",
   "ch": "http",
   "code": 0,
   "everyMin": 15,
   "fresh": 0,
-  "nextAt": "2026-12-04T20:46:00.181Z",
-  "round": 2491,
+  "nextAt": "2026-12-05T06:01:01.881Z",
+  "round": 2528,
   "runner": "cf-worker",
-  "seconds": 8,
+  "seconds": 10,
   "stage": "done",
   "tail": "Worker 采集完成：3 个号 · 无浏览器进程"
  },
