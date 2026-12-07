@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-06T15:19:23.933Z",
+ "syncedAt": "2026-12-07T00:09:42.827Z",
  "accounts": [
   {
    "secUid": "MS4wLjABAAAAGUIXLVBVRv48mNYj4ieU5HU7y6iXSST_Whana-c8Jts6t-AtB_A2b_aB4_sENp5T",
@@ -7,7 +7,7 @@
    "douyinId": "endjfjk",
    "postCount": 11,
    "ipLocation": "广东",
-   "ipAt": "2026-12-06T15:17:28.718Z",
+   "ipAt": "2026-12-07T00:06:48.757Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/8db7m3buxvzelzg/s6t_at_ba2ba_b4s_enp5_t_h7rflwba2n.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_29460abd1df1cf3c14840273fec0995d.jpeg?from=2956013662",
    "signature": "( ,,>ヮ<,,) =\n小宝贝：@小钢牙",
@@ -946,6 +946,14 @@
      "following": 81,
      "liked": 38094,
      "posts": 11
+    },
+    {
+     "at": "2026-12-07T00:06:48.757Z",
+     "day": "2026-12-07",
+     "followers": 265,
+     "following": 81,
+     "liked": 38094,
+     "posts": 11
     }
    ],
    "_probe": {
@@ -985,13 +993,13 @@
    "listPages": 2,
    "listPc": {
     "via": "sign",
-    "pages": 2,
+    "pages": 1,
     "why": "enough",
     "got": 11,
     "tries": 1,
     "add": 1
    },
-   "profileAt": "2026-12-06T15:17:28.718Z",
+   "profileAt": "2026-12-07T00:06:48.757Z",
    "posts": [
     {
      "id": "7699007556488458427",
@@ -1044,7 +1052,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ntvkht4w4odfmu1/7679482485454220145_0_a0nkiivac3.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/itwp7sy44oq1nht/7679482485454220145_7sdbjzei6z.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -1070,11 +1078,13 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ggoctkykx45za35/7644881036137423097_c93i89gy01.jpg",
-     "images": [],
+     "images": [
+      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/ks9oo5j2j114kks/7644881036137423097_0_u64cz100xi.jpg"
+     ],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/2tm60f7o4bla08l/7644881036137423097_z3vxesqwlv.mp3",
      "videoId": null,
-     "ok": false,
-     "imgTotal": 0,
+     "ok": true,
+     "imgTotal": 1,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -1233,7 +1243,7 @@
      "desc": "一切都是男的骗我 女的欠我 老的冤枉我 小的欺负我 身边的霸凌我 网上的笑话我 你们全都对不起我#双鱼",
      "digg": 14100,
      "commentCount": 79,
-     "collectCount": 1684,
+     "collectCount": 1683,
      "shareCount": 725,
      "playCount": 0,
      "createdAt": 1762166584,
@@ -1319,18 +1329,18 @@
    "secUid": "MS4wLjABAAAAAvftMroa88rJ805lS64yan1m7oliYUMxw8dftL0EdXw",
    "nickname": "wo八方来财",
    "douyinId": "yi1315987",
-   "postCount": 21,
+   "postCount": 22,
    "ipLocation": "广东",
-   "ipAt": "2026-12-06T15:17:28.727Z",
+   "ipAt": "2026-12-07T00:06:48.772Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/warifk156dc294f/oli_yumxw8dft_l0_ed_xw_jc25zns3nq.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oYVkIoeaAONrYW8DAAnAQSAF9JlgCCAAAYDybf.jpeg?from=2956013662",
    "signature": "",
    "verify": "",
    "verifyType": "none",
-   "followerCount": 71,
+   "followerCount": 72,
    "followingCount": 215,
-   "totalFavorited": 1267,
-   "awemeCount": 21,
+   "totalFavorited": 1273,
+   "awemeCount": 22,
    "live": {
     "isLive": false,
     "roomId": "",
@@ -2255,6 +2265,14 @@
      "following": 215,
      "liked": 1267,
      "posts": 21
+    },
+    {
+     "at": "2026-12-07T00:06:48.772Z",
+     "day": "2026-12-07",
+     "followers": 72,
+     "following": 215,
+     "liked": 1273,
+     "posts": 22
     }
    ],
    "_probe": {
@@ -2283,11 +2301,11 @@
      "common_labels"
     ],
     "stat": {
-     "digg_count": 9
+     "digg_count": 6
     },
     "ct": null,
     "dur": null,
-    "awemeType": 61,
+    "awemeType": 68,
     "imgCount": 0
    },
    "listStop": "no-new",
@@ -2298,20 +2316,50 @@
     "why": "empty",
     "got": 20,
     "tries": 1,
-    "add": 5,
+    "add": 6,
     "pc": {
      "pages": 0,
      "why": "idle",
-     "res": 2,
+     "res": 1,
      "scrolls": 5,
      "title": "wo八方来财的抖音 - 抖音",
      "login": false,
-     "api": "https://www-hj.douyin.com/aweme/v1/web/aweme/post/",
+     "api": "https://www.douyin.com/aweme/v1/web/aweme/post/",
      "add": 0
     }
    },
-   "profileAt": "2026-12-06T15:17:28.727Z",
+   "profileAt": "2026-12-07T00:06:48.772Z",
    "posts": [
+    {
+     "id": "7716261234567347685",
+     "account": "yi1315987",
+     "type": "note",
+     "desc": "你的坏 我也照单全收  #天秤座 #kissmebaby",
+     "digg": 6,
+     "commentCount": null,
+     "collectCount": null,
+     "shareCount": null,
+     "playCount": 0,
+     "createdAt": 1796582069,
+     "publishedAt": "2026-12-06T18:34:29.000Z",
+     "durationMs": 0,
+     "tags": [
+      "天秤座",
+      "kissmebaby"
+     ],
+     "products": [],
+     "duration": 0,
+     "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/hf0942iiyrpvsvw/7716261234567347685_oawtxx4yjo.jpg",
+     "images": [
+      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/wryk1rrkhxghp86/7716261234567347685_0_t3xer4k0ch.jpg"
+     ],
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/7uooe8wzt2pavlu/7716261234567347685_pdvclkcqgm.mp3",
+     "videoId": null,
+     "ok": true,
+     "imgTotal": 1,
+     "imgSrc": "list",
+     "imgTry": 1
+    },
     {
      "id": "7704397708472541049",
      "account": "yi1315987",
@@ -2897,8 +2945,8 @@
      "collectCount": 0,
      "shareCount": 2,
      "playCount": 0,
-     "createdAt": 1759132192,
-     "publishedAt": "2025-09-29T07:49:52.000Z",
+     "createdAt": 1759132198,
+     "publishedAt": "2025-09-29T07:49:58.000Z",
      "durationMs": 0,
      "tags": [
       "猪猪侠",
@@ -2982,7 +3030,7 @@
    "douyinId": "ww237729",
    "postCount": 1,
    "ipLocation": "广东",
-   "ipAt": "2026-12-06T15:17:28.727Z",
+   "ipAt": "2026-12-07T00:06:48.773Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/gtfnd193gsb75p3/v_gixiclk_n2m_ce3_foiu_0tryq882f3.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_919ce9fa47679563f80c81a1574df2eb.jpeg?from=2956013662",
    "signature": "希望你能记得我.",
@@ -3694,8 +3742,16 @@
      "posts": 2
     },
     {
-     "at": "2026-12-06T15:17:28.727Z",
+     "at": "2026-12-06T23:45:52.314Z",
      "day": "2026-12-06",
+     "followers": 18,
+     "following": 12,
+     "liked": 265,
+     "posts": 2
+    },
+    {
+     "at": "2026-12-07T00:06:48.773Z",
+     "day": "2026-12-07",
      "followers": 18,
      "following": 12,
      "liked": 265,
@@ -3741,7 +3797,7 @@
     "pages": 0,
     "why": "skip"
    },
-   "profileAt": "2026-12-06T15:17:28.727Z",
+   "profileAt": "2026-12-07T00:06:48.773Z",
    "posts": [
     {
      "id": "7697980969253375141",
@@ -3804,17 +3860,6 @@
     }
    },
    {
-    "id": "7555415237287365947",
-    "type": "note",
-    "got": {
-     "like": 49,
-     "comment": 20,
-     "collect": 0,
-     "share": 2,
-     "time": 0
-    }
-   },
-   {
     "id": "7567019340668875131",
     "type": "note",
     "got": {
@@ -3831,7 +3876,7 @@
     "got": {
      "like": 14100,
      "comment": 79,
-     "collect": 1684,
+     "collect": 1683,
      "share": 725,
      "time": 0
     }
@@ -3846,19 +3891,30 @@
      "share": 1,
      "time": 0
     }
+   },
+   {
+    "id": "7572194535042048101",
+    "type": "note",
+    "got": {
+     "like": 41,
+     "comment": 5,
+     "collect": 1,
+     "share": 0,
+     "time": 0
+    }
    }
   ]
  },
  "_diag": {
-  "at": "2026-12-06T15:15:51.869Z",
+  "at": "2026-12-07T00:00:51.797Z",
   "ch": "http",
   "code": 0,
   "everyMin": 15,
   "fresh": 0,
-  "nextAt": "2026-12-06T15:31:02.870Z",
-  "round": 2662,
+  "nextAt": "2026-12-07T00:15:59.016Z",
+  "round": 2697,
   "runner": "cf-worker",
-  "seconds": 11,
+  "seconds": 7,
   "stage": "done",
   "tail": "Worker 采集完成：3 个号 · 无浏览器进程"
  },
