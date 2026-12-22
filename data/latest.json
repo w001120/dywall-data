@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T14:25:33.110Z",
+ "syncedAt": "2026-12-22T00:20:32.382Z",
  "accounts": [
   {
    "secUid": "MS4wLjABAAAAGUIXLVBVRv48mNYj4ieU5HU7y6iXSST_Whana-c8Jts6t-AtB_A2b_aB4_sENp5T",
@@ -7,7 +7,7 @@
    "douyinId": "endjfjk",
    "postCount": 12,
    "ipLocation": "广东",
-   "ipAt": "2026-12-21T14:23:34.093Z",
+   "ipAt": "2026-12-22T00:18:32.372Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/mrftofbp38yy110/s6t_at_ba2ba_b4s_enp5_t_d0xz3atvx0.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_29460abd1df1cf3c14840273fec0995d.jpeg?from=2956013662",
    "signature": "( ,,>ヮ<,,) =\n小宝贝：@小钢牙",
@@ -15,7 +15,7 @@
    "verifyType": "none",
    "followerCount": 263,
    "followingCount": 78,
-   "totalFavorited": 38075,
+   "totalFavorited": 38074,
    "awemeCount": 12,
    "live": {
     "isLive": false,
@@ -35,14 +35,6 @@
     }
    ],
    "statsHistory": [
-    {
-     "at": "2026-11-12T19:04:48.438Z",
-     "day": "2026-11-13",
-     "followers": 272,
-     "following": 81,
-     "liked": 38014,
-     "posts": 10
-    },
     {
      "at": "2026-11-13T00:55:32.312Z",
      "day": "2026-11-13",
@@ -748,31 +740,66 @@
      "posts": 14
     },
     {
-     "at": "2026-12-21T14:23:34.093Z",
+     "at": "2026-12-21T23:45:52.090Z",
      "day": "2026-12-21",
      "followers": 263,
      "following": 78,
-     "liked": 38075,
+     "liked": 38074,
+     "posts": 14
+    },
+    {
+     "at": "2026-12-22T00:18:32.372Z",
+     "day": "2026-12-22",
+     "followers": 263,
+     "following": 78,
+     "liked": 38074,
      "posts": 12
     }
    ],
    "_probe": {
-    "listOk": false,
-    "keys": [],
-    "stat": null,
-    "ct": null
+    "listOk": true,
+    "keys": [
+     "aweme_id",
+     "desc",
+     "cha_list",
+     "video",
+     "statistics",
+     "text_extra",
+     "video_labels",
+     "aweme_type",
+     "image_infos",
+     "comment_list",
+     "geofencing",
+     "video_text",
+     "label_top_text",
+     "promotions",
+     "long_video",
+     "images",
+     "chapter_list",
+     "interaction_stickers",
+     "img_bitrate",
+     "chapter_bar_color",
+     "common_labels"
+    ],
+    "stat": {
+     "digg_count": 2670
+    },
+    "ct": null,
+    "dur": null,
+    "awemeType": 68,
+    "imgCount": 0
    },
-   "listStop": "",
-   "listPages": 0,
+   "listStop": "no-new",
+   "listPages": 2,
    "listPc": {
     "via": "sign",
     "pages": 1,
     "why": "enough",
     "got": 12,
     "tries": 1,
-    "add": 12
+    "add": 1
    },
-   "profileAt": "2026-12-21T14:23:34.093Z",
+   "profileAt": "2026-12-22T00:18:32.372Z",
    "posts": [
     {
      "id": "7699007556488458427",
@@ -784,8 +811,8 @@
      "collectCount": 166,
      "shareCount": 79,
      "playCount": 0,
-     "createdAt": 1792564886,
-     "publishedAt": "2026-10-21T06:41:26.000Z",
+     "createdAt": 1792564884,
+     "publishedAt": "2026-10-21T06:41:24.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -796,7 +823,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/igaus2tdwk75pfo/7699007556488458427_0_1rohgpgzxg.jpg"
      ],
-     "music": null,
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/duyh28ugqjv7rlk/7699007556488458427_le6r97kl01.mp3",
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -869,14 +896,14 @@
      "collectCount": 7,
      "shareCount": 11,
      "playCount": 0,
-     "createdAt": 1774020427,
-     "publishedAt": "2026-03-20T15:27:07.000Z",
-     "durationMs": 19400,
+     "createdAt": 1774020426,
+     "publishedAt": "2026-03-20T15:27:06.000Z",
+     "durationMs": 20,
      "tags": [
       "山西摇"
      ],
      "products": [],
-     "duration": 19400,
+     "duration": 20,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/2nqcqkwqlcp53jl/7619359712811528689_mb1abb9dus.jpg",
      "images": [],
      "music": null,
@@ -927,8 +954,8 @@
      "collectCount": 67,
      "shareCount": 36,
      "playCount": 0,
-     "createdAt": 1771244192,
-     "publishedAt": "2026-02-16T12:16:32.000Z",
+     "createdAt": 1771244191,
+     "publishedAt": "2026-02-16T12:16:31.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -956,8 +983,8 @@
      "collectCount": 12,
      "shareCount": 17,
      "playCount": 0,
-     "createdAt": 1770213235,
-     "publishedAt": "2026-02-04T13:53:55.000Z",
+     "createdAt": 1770213233,
+     "publishedAt": "2026-02-04T13:53:53.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -985,8 +1012,8 @@
      "collectCount": 706,
      "shareCount": 208,
      "playCount": 0,
-     "createdAt": 1769859232,
-     "publishedAt": "2026-01-31T11:33:52.000Z",
+     "createdAt": 1769859229,
+     "publishedAt": "2026-01-31T11:33:49.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -1014,8 +1041,8 @@
      "collectCount": 450,
      "shareCount": 166,
      "playCount": 0,
-     "createdAt": 1764931810,
-     "publishedAt": "2025-12-05T10:50:10.000Z",
+     "createdAt": 1764931807,
+     "publishedAt": "2025-12-05T10:50:07.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -1040,11 +1067,11 @@
      "desc": "面相学根本就不准 虽然我每天都极尽恶毒地言语诅咒我的仇人 但我的长相还是呆萌无辜可爱调皮大方水灵那一挂的#双鱼",
      "digg": 6317,
      "commentCount": 54,
-     "collectCount": 863,
+     "collectCount": 862,
      "shareCount": 502,
      "playCount": 0,
-     "createdAt": 1763901978,
-     "publishedAt": "2025-11-23T12:46:18.000Z",
+     "createdAt": 1763901973,
+     "publishedAt": "2025-11-23T12:46:13.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -1067,13 +1094,13 @@
      "account": "endjfjk",
      "type": "note",
      "desc": "一切都是男的骗我 女的欠我 老的冤枉我 小的欺负我 身边的霸凌我 网上的笑话我 你们全都对不起我#双鱼",
-     "digg": 14062,
+     "digg": 14100,
      "commentCount": 79,
      "collectCount": 1680,
      "shareCount": 725,
      "playCount": 0,
-     "createdAt": 1762166589,
-     "publishedAt": "2025-11-03T10:43:09.000Z",
+     "createdAt": 1762166584,
+     "publishedAt": "2025-11-03T10:43:04.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -1101,8 +1128,8 @@
      "collectCount": 6,
      "shareCount": 28,
      "playCount": 0,
-     "createdAt": 1727001198,
-     "publishedAt": "2024-09-22T10:33:18.000Z",
+     "createdAt": 1727001177,
+     "publishedAt": "2024-09-22T10:32:57.000Z",
      "durationMs": 0,
      "tags": [
       "双鱼"
@@ -1128,7 +1155,7 @@
    "douyinId": "yi1315987",
    "postCount": 22,
    "ipLocation": "广东",
-   "ipAt": "2026-12-21T14:23:34.101Z",
+   "ipAt": "2026-12-22T00:18:32.387Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/q5l4m4zdavgr4ov/oli_yumxw8dft_l0_ed_xw_q5otjzm1ne.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oYVkIoeaAONrYW8DAAnAQSAF9JlgCCAAAYDybf.jpeg?from=2956013662",
    "signature": "",
@@ -1151,14 +1178,6 @@
    },
    "related": [],
    "statsHistory": [
-    {
-     "at": "2026-11-05T13:09:10.016Z",
-     "day": "2026-11-05",
-     "followers": 76,
-     "following": 213,
-     "liked": 1256,
-     "posts": 21
-    },
     {
      "at": "2026-11-05T18:59:59.751Z",
      "day": "2026-11-06",
@@ -2110,6 +2129,14 @@
      "following": 216,
      "liked": 1287,
      "posts": 22
+    },
+    {
+     "at": "2026-12-22T00:18:32.387Z",
+     "day": "2026-12-22",
+     "followers": 71,
+     "following": 216,
+     "liked": 1287,
+     "posts": 22
     }
    ],
    "_probe": {
@@ -2165,7 +2192,7 @@
      "add": 0
     }
    },
-   "profileAt": "2026-12-21T14:23:34.101Z",
+   "profileAt": "2026-12-22T00:18:32.387Z",
    "posts": [
     {
      "id": "7716261234567347685",
@@ -2227,7 +2254,7 @@
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/86vx7zy3z3u6lwy/image6_5who1slasv.jpg",
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/581kc6jgolfuuf1/image7_6qqsnp0tae.jpg"
      ],
-     "music": null,
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/qjkyhpw0ugdao77/music_tztmdcgrvd.mp3",
      "videoId": null,
      "ok": true,
      "imgTotal": 8,
@@ -2320,7 +2347,7 @@
      "type": "video",
      "desc": "铁生 你说的对 人是应该多出去走走#稻城亚丁",
      "digg": 9,
-     "commentCount": 9,
+     "commentCount": 0,
      "collectCount": 0,
      "shareCount": 0,
      "playCount": 0,
@@ -2390,11 +2417,13 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/l8ikkvl1l3d1zjq/7699048217669457316_858ywibcnm.jpg",
-     "images": [],
-     "music": null,
+     "images": [
+      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/sdkazvb3rus05yw/7699048217669457316_0_wc74l0c9pi.jpg"
+     ],
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/dcj2kxi5djipeaf/7699048217669457316_lfap0qfvh1.mp3",
      "videoId": null,
-     "ok": false,
-     "imgTotal": 0,
+     "ok": true,
+     "imgTotal": 1,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2418,11 +2447,13 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/19sjdygwqrkvwjb/7698768041774444017_wnwgfsxvcv.jpg",
-     "images": [],
+     "images": [
+      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/a4npnepl5r59r9b/7698768041774444017_0_oantorwczw.jpg"
+     ],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/7no2q21n5yoxewi/7698768041774444017_lu4jddgb5w.mp3",
      "videoId": null,
-     "ok": false,
-     "imgTotal": 0,
+     "ok": true,
+     "imgTotal": 1,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2623,11 +2654,13 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/tm8ygmo7ehy029g/7572194535042048101_ohm0a0sojk.jpg",
-     "images": [],
+     "images": [
+      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/akpipmw5fpghjgj/7572194535042048101_0_ud5krlyg7r.jpg"
+     ],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/aiolm28fvr7rvk5/7572194535042048101_i74r2oafbi.mp3",
      "videoId": null,
-     "ok": false,
-     "imgTotal": 0,
+     "ok": true,
+     "imgTotal": 1,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2861,7 +2894,7 @@
    "douyinId": "ww237729",
    "postCount": 2,
    "ipLocation": "广东",
-   "ipAt": "2026-12-21T14:23:34.101Z",
+   "ipAt": "2026-12-22T00:18:32.388Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/8x9h7cn7ye28yjp/v_gixiclk_n2m_ce3_foiu_lee42kxzcf.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_919ce9fa47679563f80c81a1574df2eb.jpeg?from=2956013662",
    "signature": "希望你能记得我.",
@@ -3499,6 +3532,14 @@
      "following": 11,
      "liked": 268,
      "posts": 2
+    },
+    {
+     "at": "2026-12-22T00:18:32.388Z",
+     "day": "2026-12-22",
+     "followers": 20,
+     "following": 11,
+     "liked": 268,
+     "posts": 2
     }
    ],
    "_probe": {
@@ -3554,7 +3595,7 @@
      "add": 0
     }
    },
-   "profileAt": "2026-12-21T14:23:34.101Z",
+   "profileAt": "2026-12-22T00:18:32.388Z",
    "posts": [
     {
      "account": "ww237729",
@@ -3601,13 +3642,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/7qojitw5l8x9qmp/7697980969253375141_4gine6rroy.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/0bdio1njhzwzohu/7697980969253375141_0_320ureqbk7.jpg"
-     ],
-     "music": null,
+     "images": [],
+     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/3wxmn5udj75v39l/7697980969253375141_y96u5laucc.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     }
@@ -3616,10 +3655,21 @@
  ],
  "_stat": {
   "fill": 20,
-  "filled": 16,
+  "filled": 20,
   "viaApi": 0,
-  "viaPage": 16,
+  "viaPage": 20,
   "probe": [
+   {
+    "id": "7417413575377046838",
+    "type": "note",
+    "got": {
+     "like": 335,
+     "comment": 16,
+     "collect": 6,
+     "share": 28,
+     "time": 0
+    }
+   },
    {
     "id": "7567019340668875131",
     "type": "note",
@@ -3628,6 +3678,17 @@
      "comment": 10,
      "collect": 1,
      "share": 0,
+     "time": 0
+    }
+   },
+   {
+    "id": "7568447850805261285",
+    "type": "note",
+    "got": {
+     "like": 14100,
+     "comment": 79,
+     "collect": 1680,
+     "share": 725,
      "time": 0
     }
    },
@@ -3654,50 +3715,28 @@
     }
    },
    {
-    "id": "7577674393926087077",
+    "id": "7575901290028790777",
     "type": "note",
     "got": {
-     "like": 36,
-     "comment": 4,
-     "collect": 1,
-     "share": 5,
-     "time": 0
-    }
-   },
-   {
-    "id": "7582239742185278778",
-    "type": "note",
-    "got": {
-     "like": 69,
-     "comment": 14,
-     "collect": 4,
-     "share": 2,
-     "time": 0
-    }
-   },
-   {
-    "id": "7585960360549666085",
-    "type": "note",
-    "got": {
-     "like": 57,
-     "comment": 9,
-     "collect": 1,
-     "share": 0,
+     "like": 6317,
+     "comment": 54,
+     "collect": 862,
+     "share": 502,
      "time": 0
     }
    }
   ]
  },
  "_diag": {
-  "at": "2026-12-21T14:15:52.171Z",
+  "at": "2026-12-22T00:15:52.191Z",
   "ch": "http",
   "code": 0,
   "everyMin": 15,
   "fresh": 0,
-  "nextAt": "2026-12-21T14:31:07.118Z",
-  "round": 4088,
+  "nextAt": "2026-12-22T00:31:04.802Z",
+  "round": 4127,
   "runner": "cf-worker",
-  "seconds": 15,
+  "seconds": 13,
   "stage": "done",
   "tail": "Worker 采集完成：3 个号 · 无浏览器进程"
  },
