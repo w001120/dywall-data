@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-29T01:46:20.135Z",
+ "syncedAt": "2026-12-29T14:40:36.498Z",
  "accounts": [
   {
    "secUid": "MS4wLjABAAAAGUIXLVBVRv48mNYj4ieU5HU7y6iXSST_Whana-c8Jts6t-AtB_A2b_aB4_sENp5T",
@@ -7,7 +7,7 @@
    "douyinId": "endjfjk",
    "postCount": 12,
    "ipLocation": "广东",
-   "ipAt": "2026-12-29T01:44:40.907Z",
+   "ipAt": "2026-12-29T14:38:58.094Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/mrftofbp38yy110/s6t_at_ba2ba_b4s_enp5_t_d0xz3atvx0.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_29460abd1df1cf3c14840273fec0995d.jpeg?from=2956013662",
    "signature": "( ,,>ヮ<,,) =\n小宝贝：@小钢牙",
@@ -15,7 +15,7 @@
    "verifyType": "none",
    "followerCount": 263,
    "followingCount": 79,
-   "totalFavorited": 38070,
+   "totalFavorited": 38094,
    "awemeCount": 12,
    "live": {
     "isLive": false,
@@ -748,11 +748,11 @@
      "posts": 14
     },
     {
-     "at": "2026-12-29T01:44:40.907Z",
+     "at": "2026-12-29T14:38:58.094Z",
      "day": "2026-12-29",
      "followers": 263,
      "following": 79,
-     "liked": 38070,
+     "liked": 38094,
      "posts": 12
     }
    ],
@@ -772,7 +772,7 @@
     "tries": 1,
     "add": 12
    },
-   "profileAt": "2026-12-29T01:44:40.907Z",
+   "profileAt": "2026-12-29T14:38:58.094Z",
    "posts": [
     {
      "id": "7699007556488458427",
@@ -1040,7 +1040,7 @@
      "desc": "面相学根本就不准 虽然我每天都极尽恶毒地言语诅咒我的仇人 但我的长相还是呆萌无辜可爱调皮大方水灵那一挂的#双鱼",
      "digg": 6315,
      "commentCount": 54,
-     "collectCount": 861,
+     "collectCount": 860,
      "shareCount": 502,
      "playCount": 0,
      "createdAt": 1763901978,
@@ -1128,15 +1128,15 @@
    "douyinId": "yi1315987",
    "postCount": 22,
    "ipLocation": "广东",
-   "ipAt": "2026-12-29T01:44:40.917Z",
+   "ipAt": "2026-12-29T14:38:58.104Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/q5l4m4zdavgr4ov/oli_yumxw8dft_l0_ed_xw_q5otjzm1ne.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_oYVkIoeaAONrYW8DAAnAQSAF9JlgCCAAAYDybf.jpeg?from=2956013662",
    "signature": "",
    "verify": "",
    "verifyType": "none",
-   "followerCount": 71,
+   "followerCount": 70,
    "followingCount": 216,
-   "totalFavorited": 1287,
+   "totalFavorited": 1272,
    "awemeCount": 22,
    "live": {
     "isLive": false,
@@ -1151,14 +1151,6 @@
    },
    "related": [],
    "statsHistory": [
-    {
-     "at": "2026-11-12T07:17:48.079Z",
-     "day": "2026-11-12",
-     "followers": 75,
-     "following": 213,
-     "liked": 1265,
-     "posts": 21
-    },
     {
      "at": "2026-11-12T13:09:29.802Z",
      "day": "2026-11-12",
@@ -2110,6 +2102,14 @@
      "following": 216,
      "liked": 1287,
      "posts": 22
+    },
+    {
+     "at": "2026-12-29T14:38:58.104Z",
+     "day": "2026-12-29",
+     "followers": 70,
+     "following": 216,
+     "liked": 1272,
+     "posts": 22
     }
    ],
    "_probe": {
@@ -2165,7 +2165,7 @@
      "add": 0
     }
    },
-   "profileAt": "2026-12-29T01:44:40.917Z",
+   "profileAt": "2026-12-29T14:38:58.104Z",
    "posts": [
     {
      "id": "7716261234567347685",
@@ -2202,7 +2202,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "缘字诀 几番轮回  #发如雪 #天秤",
-     "digg": 40,
+     "digg": 39,
      "commentCount": 6,
      "collectCount": 1,
      "shareCount": 2,
@@ -2375,7 +2375,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "旷野，人是妈生的#川西#天秤",
-     "digg": 37,
+     "digg": 36,
      "commentCount": 6,
      "collectCount": 0,
      "shareCount": 1,
@@ -2435,7 +2435,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "如果情绪有出口 那一定是登机口#机票碎片 #登机牌 #登机前拍照",
-     "digg": 53,
+     "digg": 52,
      "commentCount": 0,
      "collectCount": 8,
      "shareCount": 13,
@@ -2451,13 +2451,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/il5tmhi067pqvnt/7698141512047817201_smwmwhc1ly.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/g3elahnejsmcu6y/7698141512047817201_0_artwe1pupd.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/w35dywitk6il548/7698141512047817201_rfcpxtuyl0.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2466,7 +2464,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "雨停了再送伞就没有意义了-#天秤 #照片",
-     "digg": 18,
+     "digg": 17,
      "commentCount": 5,
      "collectCount": 1,
      "shareCount": 0,
@@ -2496,7 +2494,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "歌名就是我想说的",
-     "digg": 15,
+     "digg": 14,
      "commentCount": 7,
      "collectCount": 0,
      "shareCount": 0,
@@ -2508,13 +2506,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/n7njqhdzio606xb/7603756180757936549_f0ug0u56ug.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/vp68tjsgd7jkp42/7603756180757936549_0_kcgtgtf99f.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/fjoyszg17bwangp/7603756180757936549_ra83897syf.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     },
@@ -2523,7 +2519,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "有点想你-#天秤",
-     "digg": 57,
+     "digg": 56,
      "commentCount": 9,
      "collectCount": 1,
      "shareCount": 0,
@@ -2552,7 +2548,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "遇到难回答的问题又不说话了#等下完这场雨 #小唐风",
-     "digg": 69,
+     "digg": 68,
      "commentCount": 14,
      "collectCount": 4,
      "shareCount": 2,
@@ -2582,7 +2578,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "你终于说出口 你对我感情也很重#疯狂动物城2 #尼克狐尼克 #朱迪尼克",
-     "digg": 36,
+     "digg": 35,
      "commentCount": 4,
      "collectCount": 1,
      "shareCount": 5,
@@ -2601,7 +2597,7 @@
      "images": [
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/hyns98if19rhqt2/7577674393926087077_0_ai52na8x6g.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/cqn4yyy7d3v7p86/7577674393926087077_09d5zldl4y.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 1,
@@ -2613,7 +2609,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "小猫知道自己是小猫吗#照片",
-     "digg": 41,
+     "digg": 40,
      "commentCount": 5,
      "collectCount": 1,
      "shareCount": 0,
@@ -2642,7 +2638,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "我的思念似六月里的小雨哗哗 #小唐风 #浪人琵琶",
-     "digg": 37,
+     "digg": 36,
      "commentCount": 6,
      "collectCount": 1,
      "shareCount": 1,
@@ -2687,7 +2683,7 @@
      "account": "yi1315987",
      "type": "video",
      "desc": "再听一遍鸳鸯戏 敬我们的初相识#唐风 #手势舞 #汉服闺蜜 #小唐风",
-     "digg": 19,
+     "digg": 18,
      "commentCount": 4,
      "collectCount": 2,
      "shareCount": 1,
@@ -2716,7 +2712,7 @@
      "account": "yi1315987",
      "type": "note",
      "desc": "总以为时间过的很慢 可是冬天又要来了",
-     "digg": 42,
+     "digg": 41,
      "commentCount": 10,
      "collectCount": 1,
      "shareCount": 0,
@@ -2765,7 +2761,7 @@
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/q8h640518ykhhko/7555559851612212537_3_lzvsrtvqm9.jpg",
       "https://dywall-m4k7.web.zaka.live/api/files/wall_media/3h2eg649jgmzsn2/7555559851612212537_4_912or2kkh6.jpg"
      ],
-     "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/l51ybb9m4kfraa4/7555559851612212537_8ro5mfagri.mp3",
+     "music": null,
      "videoId": null,
      "ok": true,
      "imgTotal": 5,
@@ -2867,7 +2863,7 @@
    "douyinId": "ww237729",
    "postCount": 2,
    "ipLocation": "广东",
-   "ipAt": "2026-12-29T01:44:40.917Z",
+   "ipAt": "2026-12-29T14:38:58.104Z",
    "avatar": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/8x9h7cn7ye28yjp/v_gixiclk_n2m_ce3_foiu_lee42kxzcf.jpg",
    "avatarSrc": "https://p3-pc.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_919ce9fa47679563f80c81a1574df2eb.jpeg?from=2956013662",
    "signature": "希望你能记得我.",
@@ -3603,7 +3599,7 @@
      "posts": 3
     },
     {
-     "at": "2026-12-29T01:44:40.917Z",
+     "at": "2026-12-29T14:38:58.104Z",
      "day": "2026-12-29",
      "followers": 22,
      "following": 10,
@@ -3654,7 +3650,7 @@
     "tries": 1,
     "add": 1
    },
-   "profileAt": "2026-12-29T01:44:40.917Z",
+   "profileAt": "2026-12-29T14:38:58.104Z",
    "posts": [
     {
      "id": "7720393201937807529",
@@ -3713,13 +3709,11 @@
      "products": [],
      "duration": 0,
      "cover": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/7qojitw5l8x9qmp/7697980969253375141_4gine6rroy.jpg",
-     "images": [
-      "https://dywall-m4k7.web.zaka.live/api/files/wall_media/0bdio1njhzwzohu/7697980969253375141_0_320ureqbk7.jpg"
-     ],
+     "images": [],
      "music": "https://dywall-m4k7.web.zaka.live/api/files/wall_media/3wxmn5udj75v39l/7697980969253375141_y96u5laucc.mp3",
      "videoId": null,
-     "ok": true,
-     "imgTotal": 1,
+     "ok": false,
+     "imgTotal": 0,
      "imgSrc": "list",
      "imgTry": 1
     }
@@ -3736,7 +3730,7 @@
     "id": "7567019340668875131",
     "type": "note",
     "got": {
-     "like": 42,
+     "like": 41,
      "comment": 10,
      "collect": 1,
      "share": 0,
@@ -3747,7 +3741,7 @@
     "id": "7571436661969192037",
     "type": "video",
     "got": {
-     "like": 19,
+     "like": 18,
      "comment": 4,
      "collect": 2,
      "share": 1,
@@ -3758,7 +3752,7 @@
     "id": "7572194535042048101",
     "type": "note",
     "got": {
-     "like": 41,
+     "like": 40,
      "comment": 5,
      "collect": 1,
      "share": 0,
@@ -3769,7 +3763,7 @@
     "id": "7577674393926087077",
     "type": "note",
     "got": {
-     "like": 36,
+     "like": 35,
      "comment": 4,
      "collect": 1,
      "share": 5,
@@ -3780,7 +3774,7 @@
     "id": "7582239742185278778",
     "type": "note",
     "got": {
-     "like": 69,
+     "like": 68,
      "comment": 14,
      "collect": 4,
      "share": 2,
@@ -3791,7 +3785,7 @@
     "id": "7585960360549666085",
     "type": "note",
     "got": {
-     "like": 57,
+     "like": 56,
      "comment": 9,
      "collect": 1,
      "share": 0,
@@ -3801,15 +3795,15 @@
   ]
  },
  "_diag": {
-  "at": "2026-12-29T01:45:52.809Z",
+  "at": "2026-12-29T14:30:52.492Z",
   "ch": "http",
   "code": 0,
   "everyMin": 15,
   "fresh": 0,
-  "nextAt": "2026-12-29T02:01:13.642Z",
-  "round": 4805,
+  "nextAt": "2026-12-29T14:45:00.000Z",
+  "round": 4852,
   "runner": "cf-worker",
-  "seconds": 21,
+  "seconds": 38,
   "stage": "done",
   "tail": "Worker 采集完成：3 个号 · 无浏览器进程"
  },
